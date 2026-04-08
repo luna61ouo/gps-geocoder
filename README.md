@@ -78,8 +78,8 @@ gps-geocoder places import "已儲存的地點.json"
 **Manual add:**
 
 ```bash
-gps-geocoder places add --name "家" --lat 25.0340 --lng 121.5645
-gps-geocoder places add --name "公司" --lat 25.0478 --lng 121.5170 --address "台北市中正區北平西路3號"
+gps-geocoder places add --name "Home" --lat 25.033 --lng 121.565
+gps-geocoder places add --name "Office" --lat 25.042 --lng 121.543 --address "Taipei, Zhongxiao E. Rd."
 ```
 
 ---
