@@ -26,10 +26,10 @@ Think of it as a blank globe:
 
 ```bash
 # Core only (places, no map support)
-pip install gps-geocoder
+pip install "gps-geocoder @ git+https://github.com/luna61ouo/gps-geocoder.git"
 
 # Core + map support (any region)
-pip install gps-geocoder[maps]
+pip install "gps-geocoder[maps] @ git+https://github.com/luna61ouo/gps-geocoder.git"
 ```
 
 Or from source:
@@ -131,7 +131,7 @@ Maps are regional plugins. Install only what you need:
 | `jp` | Japan | ~400 MB | `gps-geocoder init jp` |
 | `kr` | South Korea | ~100 MB | `gps-geocoder init kr` |
 
-All maps require `pip install gps-geocoder[maps]`. Maps also auto-build on first query if not initialized.
+All maps require `pip install "gps-geocoder[maps] @ git+https://github.com/luna61ouo/gps-geocoder.git"`. Maps also auto-build on first query if not initialized.
 
 More maps will be added over time. See [MAPS.md](gps_geocoder/maps/MAPS.md) for details.
 

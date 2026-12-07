@@ -37,10 +37,10 @@ Maps are regional and can be large. Only install the regions the user actually n
 
 ```bash
 # Core only (places, no maps)
-pip install gps-geocoder
+pip install "gps-geocoder @ git+https://github.com/luna61ouo/gps-geocoder.git"
 
 # Core + map support (any region)
-pip install gps-geocoder[maps]
+pip install "gps-geocoder[maps] @ git+https://github.com/luna61ouo/gps-geocoder.git"
 ```
 
 After installing, build the maps the user needs:
